@@ -21,17 +21,35 @@ Primarily at Hogwarts School of Witchcraft and Wizardry.
 MAIN CHARACTERS
 ---------------
 
-- Harry Potter
-- Hermione Granger
-- Ron Weasley
-- Albus Dumbledore
-- Severus Snape
-- Lord Voldemort
-- Draco Malfoy
-- Rubeus Hagrid
-- Sirius Black
-- Ginny Weasley
+Harry Potter:
+The main character of the series. He is a young wizard and a Gryffindor student.
 
+Hermione Granger:
+Harry Potter's best friend. She is highly intelligent, brave, and a Gryffindor student.
+
+Ron Weasley:
+Harry Potter's best friend. He comes from the Weasley family and is a Gryffindor student.
+
+Albus Dumbledore:
+The headmaster of Hogwarts School of Witchcraft and Wizardry.
+
+Severus Snape:
+The Potions professor at Hogwarts and later the Headmaster.
+
+Lord Voldemort:
+The main villain of the Harry Potter series.
+
+Draco Malfoy:
+A Slytherin student and Harry Potter's rival.
+
+Rubeus Hagrid:
+The Keeper of Keys and Grounds at Hogwarts.
+
+Sirius Black:
+Harry Potter's godfather.
+
+Ginny Weasley:
+Ron's sister and later Harry Potter's wife.
 ========================================
 
 HOGWARTS HOUSES
