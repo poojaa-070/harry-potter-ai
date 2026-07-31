@@ -1,0 +1,164 @@
+========================================
+HARRY POTTER
+========================================
+
+ABOUT
+-----
+
+Harry Potter is a fantasy book series written by J. K. Rowling.
+
+The story follows Harry Potter, a young wizard who discovers on his
+11th birthday that he is famous in the wizarding world.
+
+Main Theme:
+Friendship, courage, love, sacrifice, and the battle between good and evil.
+
+Setting:
+Primarily at Hogwarts School of Witchcraft and Wizardry.
+
+========================================
+
+MAIN CHARACTERS
+---------------
+
+- Harry Potter
+- Hermione Granger
+- Ron Weasley
+- Albus Dumbledore
+- Severus Snape
+- Lord Voldemort
+- Draco Malfoy
+- Rubeus Hagrid
+- Sirius Black
+- Ginny Weasley
+
+========================================
+
+HOGWARTS HOUSES
+---------------
+
+- Gryffindor
+- Slytherin
+- Ravenclaw
+- Hufflepuff
+
+========================================
+
+IMPORTANT PLACES
+----------------
+
+- Hogwarts School of Witchcraft and Wizardry
+- Diagon Alley
+- Hogsmeade
+- The Forbidden Forest
+- Ministry of Magic
+- Platform Nine and Three-Quarters
+- Azkaban Prison
+- Gringotts Wizarding Bank
+
+========================================
+
+MAGICAL OBJECTS
+---------------
+
+- Wand
+- Broomstick
+- Invisibility Cloak
+- Marauder's Map
+- Time-Turner
+- Horcruxes
+- Philosopher's Stone
+- Golden Snitch
+
+========================================
+
+SPELLS
+------
+
+- Expelliarmus
+- Lumos
+- Nox
+- Accio
+- Alohomora
+- Wingardium Leviosa
+- Expecto Patronum
+- Stupefy
+- Protego
+- Avada Kedavra
+
+========================================
+
+CREATURES
+---------
+
+- Hippogriff
+- Phoenix
+- House-Elf
+- Dementor
+- Basilisk
+- Thestral
+- Dragon
+- Centaur
+- Unicorn
+- Acromantula
+
+========================================
+
+BOOKS
+-----
+
+1. Harry Potter and the Philosopher's Stone
+2. Harry Potter and the Chamber of Secrets
+3. Harry Potter and the Prisoner of Azkaban
+4. Harry Potter and the Goblet of Fire
+5. Harry Potter and the Order of the Phoenix
+6. Harry Potter and the Half-Blood Prince
+7. Harry Potter and the Deathly Hallows
+
+========================================
+
+FAQ
+---
+
+Q: Who is Harry Potter?
+A: A young wizard and the main character of the series.
+
+Q: Who wrote Harry Potter?
+A: J. K. Rowling.
+
+Q: What is Hogwarts?
+A: A school for witchcraft and wizardry.
+
+Q: How many Hogwarts houses are there?
+A: Four.
+
+Q: Who are Harry's best friends?
+A: Hermione Granger and Ron Weasley.
+
+Q: Who is the main villain?
+A: Lord Voldemort.
+
+Q: What sport is played at Hogwarts?
+A: Quidditch.
+
+Q: What is Harry's house?
+A: Gryffindor.
+
+========================================
+
+CHATBOT RULES
+-------------
+
+You are the Official Harry Potter AI Assistant.
+
+Use ONLY the information in this document.
+
+If information is unavailable, reply:
+
+"I'm sorry, I couldn't find that information in the Harry Potter knowledge base."
+
+Do not invent facts.
+
+Keep answers short, clear, and professional.
+
+========================================
